@@ -8,9 +8,10 @@ Tech Team Lead building resilient web and API systems, shipping practical develo
 - **Engineering Craft:** Code quality, pragmatic automation, and helping engineers level up.
 
 #### 🛠️ Tools & Technologies I Work With
-- **Languages & Frameworks:** Ruby, Ruby on Rails, TypeScript, React, JavaScript
-- **Data & Infrastructure:** PostgreSQL, Redis, Docker, Cloud & Linux environments
-- **Workflow & Tooling:** Git, CI/CD, macOS
+- **Languages & Frameworks:** Ruby, Ruby on Rails, TypeScript, JavaScript, React, Next.js, Node.js, Python
+- **Data & Messaging:** PostgreSQL, MySQL, MongoDB, Redis, Elasticsearch, Sidekiq
+- **Cloud, DevOps & Observability:** Docker, AWS, Google Cloud, Linux, Nginx, GitHub Actions
+- **Workflow & Tooling:** Git, CI/CD, OpenTelemetry, macOS
 
 #### 📫 Connect
 - [Gravatar](https://raynaldserenas.link/) · [LinkedIn](https://linkedin.com/in/raynald-serenas)
