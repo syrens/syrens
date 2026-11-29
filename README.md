@@ -1,16 +1,16 @@
-## Hi there 👋
+### Hi, I'm Raynald (Biboy) 👋
 
-<!--
-**syrens/syrens** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Tech Team Lead building resilient web and API systems, shipping practical developer tools, and mentoring engineering teams.
 
-Here are some ideas to get you started:
+#### 🔭 What I'm Exploring
+- **Architecture & Systems:** Designing maintainable full-stack and API architectures with a focus on reliability and clean boundaries.
+- **Developer Tooling:** Building custom Ruby gems and tinkering with lightweight macOS utilities.
+- **Engineering Craft:** Code quality, pragmatic automation, and helping engineers level up.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+#### 🛠️ Tools & Technologies I Work With
+- **Languages & Frameworks:** Ruby, Ruby on Rails, TypeScript, React, JavaScript
+- **Data & Infrastructure:** PostgreSQL, Redis, Docker, Cloud & Linux environments
+- **Workflow & Tooling:** Git, CI/CD, macOS
+
+#### 📫 Connect
+- [Gravatar](https://raynaldserenas.link/) · [LinkedIn](https://linkedin.com/in/raynald-serenas)
